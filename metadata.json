@@ -1,0 +1,6 @@
+{
+  "name": "ProPlan Practice",
+  "description": "Mobile-friendly MS Project Professional desktop interface replica for scheduling interview practice with Gantt charts, critical path, baselines, and ELV demo project.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

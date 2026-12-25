@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-msp-green: #107C41;
+  --color-msp-green-dark: #0B5C2F;
+  --color-msp-green-light: #E6F4EA;
+  --color-msp-ribbon: #F3F2F1;
+  --color-msp-surface: #FFFFFF;
+  --color-msp-border: #D2D0CE;
+  --color-msp-border-soft: #E1DFDD;
+  --color-msp-text: #201F1E;
+  --color-msp-muted: #605E5C;
+  --color-msp-blue: #2B7DE9;
+  --color-msp-blue-dark: #154A8A;
+  --color-msp-critical: #C4314B;
+  --color-msp-critical-dark: #8B1D31;
+  --color-msp-delayed: #D83B01;
+  --color-msp-baseline: #8A8886;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: #F3F2F1;
+    color: #201F1E;
+    overflow: hidden;
+  }
+
+  /* Compact crisp scrollbars matching desktop Office aesthetic */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #F3F2F1;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #C8C6C4;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #A19F9D;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth touch horizontal scrolling on Android */
+.touch-scroll {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-x: contain;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
